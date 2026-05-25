@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@keyframes pulseEKG {
+  0% {
+    stroke-dashoffset: 80;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-\[pulseEKG_0\.5s_linear_infinite\] {
+  animation: pulseEKG 0.5s linear infinite;
+}
+
+.animate-\[pulseEKG_1\.5s_linear_infinite\] {
+  animation: pulseEKG 1.5s linear infinite;
+}
